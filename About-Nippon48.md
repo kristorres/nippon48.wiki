@@ -19,8 +19,9 @@ practice with or otherwise demonstrate my knowledge of.
   6. Scala templates
   7. HTTP requests and responses
   8. HTML forms (and form validations)
-  9. Configurations in *.conf* files
-  10. `sbt` build settings and commands
-  11. Multiple sub-projects
-  12. Bootstrap
-  13. jQuery
+  9. Unit tests with specs2
+  10. Configurations in *.conf* files
+  11. `sbt` build settings and commands
+  12. Multiple sub-projects
+  13. Bootstrap
+  14. jQuery
