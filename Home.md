@@ -1,1 +1,1 @@
-Welcome to the nippon48 wiki!
+Welcome to the **Nippon48 Wiki**!
